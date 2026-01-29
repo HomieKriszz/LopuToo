@@ -55,7 +55,7 @@ namespace Loputoo
 
             if (Kuupäev != "")
             {
-                Console.WriteLine("Sinu sünnipäev on" + Kuupäev);
+                Console.WriteLine("Sinu sünnipäev on " + Kuupäev);
             }
             else
             {
